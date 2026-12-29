@@ -1,0 +1,25 @@
+{
+  "scene": "dance",
+  "setting": "真实剧院现场录制，一条连续升降摇臂镜头。深蓝幕布和哑光木地板，舞台正中一圈细嵌铜线，两侧竖条灯。六位成年专业舞者各穿固定纯色上衣、黑舞裤、黑软鞋，束发。全程无伴舞出入，左右按观众视角。每半秒一拍，脚下圆形追光跟随被点名的人，保持每人的身份和衣色。",
+  "sound": "每分钟 120 拍的干净鼓点，六人轮流踏步，击掌声与动作同步，起跳落地时鞋底落木板，结尾骤停。",
+  "shots": [
+    {
+      "opening": "Full stage, live theatre rehearsal photographed from the central stalls. Exactly SIX adult contemporary dancers facing the lens, a single equally spaced row along the horizontal midline matching the reference. Full bodies, all twelve black shoes visible. Athletic women with hair secured neatly back, varied complexions and real individual faces. Neutral starting stance with feet apart, arms naturally relaxed at sides, attentive. Their plain short-sleeved dance tops from left to right are red, white, cobalt BLUE, yellow, emerald GREEN, purple. Everyone in soft black trousers. Their heads about 38% of image height from top, feet at 64%. Retain generous negative space above and below, wide framing. Deep navy pleated velvet backdrop, thin warm vertical strip lights in trios either side. A single thin brass circle inlaid in the scuffed dark wood joins on the stage floor, stretching into the foreground as shown. Authentic stage light, gentle rim light, subtle floor reflections, soft cast shadows. No audience or other performers visible.",
+      "camera": "观众席正中开场，摇臂在正面全身景和近乎垂直的俯拍之间连续升降，保留六位舞者和脚下的追光。",
+      "actions": [
+        "0秒六人垂臂站成一排。0.5秒红衣先沉膝再举臂，白、蓝、黄、绿、紫严格每隔半秒续上这次动作，脚下暖白追光也挨个传递。没有轮到的人脚掌留地。4秒最后的紫衣放下手，4.5秒六人同步下沉一次。以观众席正中全景开场，略向右侧滑，保持左右最外侧的手都不出画。",
+        "0秒起红白、蓝黄、绿紫各自向同伴移近半步。1.5秒三对同时用内侧掌心相击，外侧手斜上伸。2秒松手，三对同时沿半圆换位，红、蓝、绿从近侧经过，白、黄、紫从远侧绕行。5秒每一对只换一次左右位置。从观众席向上摇升，看清半圆的两条深度通道，落点时仍能看全六双鞋。",
+        "0–2秒中央蓝黄向台口抢两步，两翼向后展开，形成中央低、两翼高的箭头。2秒中央两人先深蹲，3秒轮到红紫，4秒白绿才低下去，每一组起身时双手由腰侧甩到斜上方。队列的左右次序始终不改。略向左绕，俯视箭尖，始终以舞台中央铜环为固定参照。",
+        "0–2.5秒三对各自转成纵队，红蓝绿向台口，白黄紫向后场。3秒前排三人同时下蹲、双手横开，后排反向高举。4秒两排互换高低，脚下位置保持不动。5秒还原站姿，六人呈前后三列。先从左斜上方看纵深差，再抬高到接近俯拍，三列都要有分开的头顶轮廓。",
+        "0–4.5秒中央蓝和黄留在原位原地各转一整圈。两翼四人绕开中央人，红衣经最前侧移到右端，绿衣从它后面穿到左端。后排白衣经最远端去右，紫衣经靠内的弧线去左。握臂收紧，交叉时只交换位置，不交换衣服。完整保留四条半椭圆和两个原地支点，镜头升到舞台中心接近垂直向下。",
+        "0秒前后两排向内合拢，每一列由纵向转成横向。2.5秒三对再次击掌，仍是原搭档，左右三组现在完全对调。3秒松开，三对各退回半步、外侧手划弧至身侧，5秒六个人横向排出开场的反序。从俯拍平滑降回正面宽景，击掌时保留全部三对手掌，画面中心固定在蓝黄之间。",
+        "0.5秒最左一对先屈膝，1秒紫绿同时跃起，落稳后2秒黄蓝跳，3秒白红最后跳。暖光只追当前跳起的一对，其他四人保持直立。4秒全员同拍再跳一次，屈膝缓冲，鞋尖落回各自原来的木板。降低到接近腰高的正面全身景，地板留出清楚的离地间隙，严禁摇臂跟人上下抖动。",
+        "0–4秒六人从逆序横排折出正六边形。紫和红分别收向圆的左右端。绿蓝前进，黄白后退。入位时双臂横开，再按脚下鼓点沉肩，六人之间留有间隙。5秒从圆的最右点沿逆时针看，依次为红白黄紫绿蓝。从正面一口气抬至高位，铜线圆心保持在画面中心，看清六边形是从平排折出的。",
+        "0–5秒六人以相同角速度沿铜环逆时针前进两个顶点，彼此不超车。抬臂波从圆右侧红衣起，经白黄紫绿蓝逐个追到下一位，间隔严格半秒。旋转结束时红衣应到原先黄衣所在的左后位置，原来的右端由绿衣占据。几乎垂直俯拍，镜头只向上升半米，不能绕着队形旋转，舞台左右不翻转。",
+        "0–1秒红、黄、绿收成内三角，白、紫、蓝向外扩成外三角。1秒两组三角同时起转，内圈顺时针，外圈逆时针，二者都走过120度。内圈压低重心、外圈伸臂。内外两人处在同一条半径上时仍要前后分离。高位正俯角锁住，略拉大景别，地上铜圈留在内外两组三角之间。",
+        "0秒内圈停止转动向外展开，外圈三人再逆时针走两个顶点，同时收回同一半径。2.5秒重新排成先前的六边形。随后黄白沿后弧往前、绿蓝从近侧退后，红紫向两边拉开，六个人再次并到一条线。缓慢退向观众席并降机位，让六边形从立体纵深压回水平横线，保持脚尖入画。",
+        "0.5秒舞台最右的红衣先沉膝举手，接着白蓝黄绿紫每隔半秒跟上。追光从右向左一格格移过，回响开场动作。4秒中央黄蓝降到最低，两侧四人高举成外展扇面，六束追光同时点亮，最后半秒全员定格。退回开场同一正面机位，保持同样焦距，让两端颜色的左右反转一眼可辨。"
+      ]
+    }
+  ]
+}

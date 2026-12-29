@@ -1,0 +1,25 @@
+{
+  "scene": "cups",
+  "setting": "私人俱乐部的现场近景，墨绿呢面、深胡桃木围边、顶灯偏暖，细小压痕、手指投影与杯身反射一致。画面只收两位成年表演者各一只手和桌面，不切反应镜头。三只等大的金属罩杯始终杯口朝下，杯沿压住呢面滑行。左右均按观众视角，黑袖在远侧，白袖在近侧。两只手捏顶钮带杯，静止杯不跟着动。只能在蓝杯完全抬起时看见球，不能穿过不透明杯壁。禁止代换颜色、额外小球、电子特效。",
+  "sound": "呢面上有短促的金属摩擦声，两声轻敲之后抽掉环境音乐。掀杯时留出安静，落杯有实在的闷响。",
+  "shots": [
+    {
+      "opening": "A candid close shot from a filmed live sleight-of-hand routine in a real private club. EXACTLY three equally sized opaque upside-down metal magician bell cups with small top knobs on a billiard-green baize mat and nothing else except a SINGLE small red ball and SINGLE brass counter. Left at x=34% a brushed copper inverted cup with a dark ring, right x=66% brushed silver with black rim. Middle x=50% a vivid metallic blue inverted cup is held UP in the air by its silver knob by a natural human hand coming from the TOP EDGE, black suit sleeve. A clearly visible air gap and one cherry-red felt ball directly underneath on the table. Three centers aligned across the table. At lower left the fingertips of a second adult with ivory cuff reach in toward one flat brass token on a thin gold betting line with three ticks on the felt. Precisely preserve this framing including the empty felt and single coin at bottom. Warm tungsten practical light, realistic contact shadows, fine felt nap and scratches, hand skin folds, honest worn metal reflections, no graphic markings.",
+      "camera": "从观众一侧斜俯拍，交换时升高看清前后弧线，揭杯时降低看清杯底，保留三杯和筹码。",
+      "actions": [
+        "0秒先看清裸露的红球。黑袖拇指和食指捏着银钮，保持蓝杯竖直。0.6–1.9秒白袖将黄铜筹码沿近侧直线从左推到中点。2.2秒蓝杯开始垂直下降，3.6秒罩严球。左右两杯连杯沿都不挪。从呢面斜上方缓慢抬高，留出蓝杯与球之间的空气，再纳入三处刻线。",
+        "0.6–2.4秒黑袖带铜杯走后弧，白袖带蓝杯走前弧，先交换左中两位。黑袖去接刚到中间的铜杯，白袖跨去拿银杯。3.3–4.7秒两手按同样的前后关系换中右两杯，藏球的蓝杯独留左端。俯角加大，保持三个位置同尺度。每次交叉时都让出前后两条亮边。",
+        "0.6秒白袖回到筹码，把它沿下注线推到左边，1.8秒松手。黑袖装作接到提示，偏偏在2秒掀中间的银杯，停在空白的呢面上方一拍，4.4秒放回去。蓝杯在左，黑袖绝不碰它。镜头向桌面降低并略偏到左侧，确保银杯下露出的一圈绿色与左杯同时可见。",
+        "0.8秒两人越过中间的银杯分别捏住最左蓝杯、最右铜杯。黑袖向远侧推蓝，白袖向近侧拉铜。2.5秒蓝、银、铜从远到近排成竖列，银杯纹丝不动。4.2秒外侧两杯到达对方的刻线，筹码留在错误的一侧。快速升高到近乎俯视，压住机身滚转，前后两个半圆必须完整留在画内。",
+        "0.6–1.9秒黑袖拉铜杯、白袖拉银杯，先换左中。稳住半秒不让右侧蓝杯提前启动。2.9–4.4秒黑袖再带铜杯向右，白袖将蓝杯从右收回中央。停住时押注的筹码仍在左侧。保持微俯，横移从左边的一对过渡到右边的一对，不能裁掉静止杯。",
+        "0.2秒黑袖佯装要碰蓝色顶钮，悬停后突然偏到左端。1.6秒反而从押注筹码后面拎起银杯，2.6–3.5秒把空杯下方留给观众看。白袖不动筹码。4.5秒银杯重新落在原来的左点。向左前方压低，看到空的落点，保留右侧铜杯的黑环作为方向参照。",
+        "0.6–2.1秒黑袖带中间蓝杯从远侧绕到右端，白袖带右侧铜杯到中央。2.9–4.4秒银、铜再换左中，黑袖沿后弧，白袖沿前弧。蓝杯停在最右端，不参与第二次交换。先抬升，再沿长边向右平移少许，跟踪第二次交叉时仍能看到蓝杯。",
+        "0.5–1.9秒白袖把筹码一气推过中点，落到右刻线。1.9秒黑袖单独提起右端蓝杯。2.8–3.5秒让红球停在下注点后方，另外两杯保持着地。4.5秒蓝杯再次罩住红球，白袖退出。短推到右侧的押注位置并降低观察角，让杯口与球顶之间出现清楚缝隙。",
+        "0.6–2秒左边铜杯走远弧，中央银杯走近弧，两杯交换。3–4.4秒黑袖改拿银杯，白袖改拿铜杯，原路的另一侧再换一次。这个诱导动作结束后两杯看似没动，蓝杯和筹码一直在右。回到两手正上方，先让观众看清交换的中间结果，再回到三杯并排。",
+        "0.5–2.6秒先做大范围交换，黑袖将最左铜杯经银杯后方送到右端，白袖把蓝杯经前方带到左端。3.5–4.7秒黑袖改拉银杯，白袖把刚落位的铜杯拉回中间。黄铜筹码在右侧没有追上球。大交换时退到全桌，第二次交换转到略偏右的高斜角。",
+        "0.4–1.7秒蓝杯和铜杯先交换，蓝杯来到中央。2.4–4.5秒黑袖带铜杯向后，白袖带银杯向前，两杯越过扣住球的蓝杯，完成最后一次外圈互换。两只手同时松开，不再挪筹码。从斜上方升至全景，三个落点与筹码线平行。最后一次交叉不推镜。",
+        "0.7–1.7秒白袖先竖直提起押注的右端铜杯，露出空台面，保持不落。停一秒，2.7秒黑袖才提起中间蓝杯。3.8秒红球在中央被揭示，左端银杯没有离桌。双手举杯到结束，筹码孤零零留在右端。降到观众视线一侧，从空的右点缓缓移回中央，末帧同时保留球、两个被举起的杯和右侧筹码。"
+      ]
+    }
+  ]
+}

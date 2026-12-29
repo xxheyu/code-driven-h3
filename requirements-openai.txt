@@ -1,0 +1,2 @@
+# Optional dependency for --backend openai (Responses API and GPT-Image-2 edits).
+openai==2.54.0

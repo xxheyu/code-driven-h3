@@ -1,0 +1,25 @@
+{
+  "scene": "convoy",
+  "setting": "清晨的封闭试车场，宽阔的深灰沥青路蜿蜒穿过干燥草地，红白路肩、金属护栏，低角度阳光照出轮胎磨痕。实拍汽车广告，四台同尺寸硬顶轿跑，始终向前行驶，写实速度、悬挂和车漆反光。航拍一镜到底，四车全部留在画内。左右一律按行驶方向判定，前后按车身中心比较。全程不加第五辆车、字幕、尾焰或碰撞。",
+  "sound": "四台引擎音高交替上扬，轮胎压缝轻响，靠近分隔岛有短促反射声，结尾风噪抬起。",
+  "shots": [
+    {
+      "opening": "Real full-size motorsport photography from a tracking helicopter behind and ABOVE the cars, looking steeply down. Four matched modern hardtop GT coupes driving AWAY from camera on a very wide closed test track, no other vehicles. They are evenly spread in ONE perfectly horizontal row at y=51% with visible grey road between, all four roofs and tails fully visible. From left to right the cars are red with twin narrow longitudinal white stripes, cobalt blue with one broad longitudinal yellow stripe, lemon yellow with one black rectangle on the roof, pearl white with an ORANGE stripe across its roof sideways. Convincing black tires and wheels, detailed tail lamps, realistic glass reflections, dark vents and exhausts, no numbers, no badges. Asphalt rubber streaks, irregular red and white kerbs and real crash barriers, pale dry grass, long low morning light. Closed bend curving away right filling picture, no horizon. Small background blocks become genuine trackside sheds and barriers.",
+      "camera": "从队伍后方连续航拍，平滑地横移和升降，始终保留四车与两边的路肩。",
+      "actions": [
+        "0秒四车平排入弯。蓝车和最右白车先同步给油，红车与黄车并排略收油，四台都守住原来的横向跑线。2.5秒蓝白已跨出约一车身。5秒两辆前车中心齐平，红黄在后约九米，留下两条可以交换的斜向通道。队伍正后上方起步，慢慢滑到右后方并升高，把两排间新露出的整条沥青带纳入画面。",
+        "0秒蓝车从红车前侧向左横切，红车从它后面向右穿。右边的车先保持一秒，1秒白车才向内收，黄车绕白车尾转向最外侧。俯看两次交叉错开整整一秒，蓝白始终同排领先，车身没有横移打滑。从右后方升到大俯角，横移到跑道正上方偏后，完整拍下两组 X 形行驶路径。",
+        "0秒红车沿左内道追回已在外道的蓝车，白车同时被右外道黄车追近。四车都沿着各自的弯曲跑线行驶，2.5秒四台车的车身中心再次齐平。红黄继续向前穿出，5秒前排改为红黄，蓝白落到后一排，整个过程不再换道。从高处落向左后方斜拍，临近四车齐平时让四块车顶依然完整可见。",
+        "0秒向前突出的红车从左内道切向右内道，落在后排的白车反向换到左内道。两个外侧哨位不能跟着变道，蓝守最左，黄守最右。2.5秒红白一前一后经过跑道中线。5秒蓝白占左半幅，红黄占右半幅。用平滑横移越过两支队列的中缝，抬高到接近垂直俯视，保留弯外侧路肩。",
+        "0秒弯道前方出现橙黑相间的中央分隔岛。蓝黄各自向外让出空间，白车贴着岛左侧，红车贴着岛右侧。4.6秒左右红黄并肩先进入分隔区，蓝白稍后走岛的左边，四辆车分成有清晰空隙的两组，内侧两车都不越岛。先高位露出分隔岛，再向右后方缓缓转动，绝不让护栏遮住内侧两车。",
+        "0秒四车保持两两分流，经过岛尾后蓝白从左侧同步加速，右侧红黄保持前进但减小相对速度。岛退到四车身后，蓝白先追平再并肩领先，4秒已经越过右边一排，5秒左右两组的前后关系完全反转。随队列落低，机位从右后侧滑到左后侧，让分隔岛从下沿退出，视线仍含四辆车。",
+        "0秒蓝车从左外道收回一点并放慢，黄车从右外道收回一点并提速，两台到同一横线。白车从左内道突出到队伍正前，红车从右内道退到正后。5秒把纵横两条对角线都拉到十六米，构成顶点清楚的空心菱形。机位从左后升到高位正后俯看，留出能看清菱形中空部分的画面。",
+        "0秒起四车在不断前进的同时，围绕车阵中心顺时针换位。白车从领位缓缓滑向右侧，右侧的黄车退到尾部。红车挪到左侧，蓝车由左翼补到前面。3.25秒四车构成旋转中的方框，5秒完成第一段四分之一圈。保持高位，使远端道路朝画面上方，轻微右移，镜头自身不跟着车阵旋转。",
+        "0秒不要停住车阵。四车顺着同一方向继续轮转，蓝车自领位移向右侧，白车从右侧回落至尾位，黄车提到左侧，红车从左翼接替领车。5秒前后车中心相距十六米，与上一段开头相比四辆车分别换到对角位置，车头依旧向前。高位从右偏逐渐跨向左偏，俯视车顶条纹，路面向下掠过表现前进速度。",
+        "0秒红车和白车保持在车阵纵轴，彼此只稍微缩短纵距。蓝车、黄车从两侧同步向中间挤近，横向中心距由十六米收至六点四米。5秒两翼几乎贴着首尾车的斜后方和斜前方，仍留出一个能看见地面的窄菱形。镜头逐渐降低到右后方，缩短拍摄距离，强调窄队形中两翼与前后车的间隔。",
+        "0秒左黄右蓝从两翼张开并且向前超越，红车只向左让出中轴，白车只向右收紧。红车先于白车保持内线，2秒左右两翼先越过红车。5秒黄蓝领跑，红白落在中间一排，两台内侧车尾相互对齐。平滑拉升到能够容下正在展开的两翼，回到道路正后方，远处开始露出黑白终点格。",
+        "0秒黄蓝两车守住外侧并稍收油门，红白从内侧把八米差距追回。4秒四台车排成新的水平线，左黄、左中红、右中白、右蓝。队形保持至黑白格终点带，四个车头几乎同一拍掠过终点，镜头结束时四车仍继续向前。收尾升到俯拍全景，把终点带与四车同时放进画面，越线后继续前飞，不定格。"
+      ]
+    }
+  ]
+}

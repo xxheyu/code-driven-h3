@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="36" viewBox="0 0 88 36" role="img">
+  <title>Blog</title>
+  <rect width="88" height="36" rx="9" fill="#2c50ee"/>
+  <g transform="translate(13 8) scale(.8)" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="3" y="3" width="18" height="18" rx="2.5"/>
+    <path d="M8 8h8m-8 4h8m-8 4h4"/>
+  </g>
+  <text x="40" y="23.2" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" textLength="33" lengthAdjust="spacingAndGlyphs" fill="white">Blog</text>
+</svg>
